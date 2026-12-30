@@ -1,0 +1,480 @@
+{
+ "_cond": "T298.15K-rho0.99704",
+ "_root": "simulation_inputs/gpumd_transport/production/T298.15K-rho0.99704",
+ "temp_C": 25.0,
+ "temp_K": 298.15,
+ "density_g_cm3": 0.99704,
+ "n_runs": 5,
+ "_note": "25.0 °C (298.15 K), density 0.99704 g/cm³, NVT at fixed volume. Most reference values are direct measurements; the experimental tau2_HH is converted from NMR T_1 data, and its 15 and 35 °C values are read from the tau_d curve in Fig. 2 of Krynicki (1966).",
+ "_conventions": {
+  "D": "linear fit MSD = 6Dt + c to msd.dat over 20-100 ps",
+  "eta": "eta(raw) from viscosity_result.txt, averaged over the 25-75 ps plateau (window checked on the data)",
+  "tau2_HH": "tau_int of the HH_l2 row of rotation_result.txt: ∫₀^∞ C₂ dt by the trapezoidal rule up to the maximum lag, without fitted-tail extrapolation; includes a positive discretization bias of about 2.3%",
+  "tau_others": "tau2_dipole, tau2_OH and tau1_* are the time parameter tau of a KWW (stretched-exponential) fit, not tau_eff or tau_int; older convention, not reported in the manuscript",
+  "err": "error bars: sample standard deviation (ddof = 1) of the per-trajectory values",
+  "parser": "gpumd/test/scripts/extract_transport.py"
+ },
+ "quantities": {
+  "D": {
+   "label": "$D$",
+   "unit": "10$^{-5}$ cm$^2$ s$^{-1}$",
+   "ref": 2.299,
+   "ref_label": "Exp.",
+   "ref_source": "measured values tabulated in Holz, Heil & Sacco, PCCP 2, 4740 (2000)"
+  },
+  "eta": {
+   "label": "$\\eta$",
+   "unit": "mPa s",
+   "ref": 0.8903,
+   "ref_label": "Exp.",
+   "ref_source": "Korson, Drost-Hansen & Millero, JPC 73, 34 (1969) Table II"
+  },
+  "tau2_HH": {
+   "label": "$\\tau_2$",
+   "unit": "ps",
+   "ref": 2.36,
+   "ref_label": "Exp.",
+   "ref_source": "T_1 measured by Jonas et al., JCP 65, 582 (1976), converted by Kumar & Skinner, JPCB 112, 8311 (2008), and tabulated in Vega & Abascal, PCCP 13, 19663 (2011), block 15"
+  },
+  "tau2_dipole": {
+   "label": "$\\tau_2$, dipole",
+   "unit": "ps",
+   "ref": 1.9,
+   "ref_label": "Exp.",
+   "ref_source": "superseded; do not use for comparison"
+  },
+  "tau2_OH": {
+   "label": "$\\tau_2$, OH",
+   "unit": "ps",
+   "ref": 1.95,
+   "ref_label": "Exp.",
+   "ref_source": "older convention, not reported in the manuscript"
+  }
+ },
+ "models": {
+  "param-0": {
+   "display": "Initial",
+   "step": 0,
+   "runs": {
+    "D": [
+     0.509739,
+     0.50103,
+     0.511788,
+     0.511538,
+     0.502053
+    ],
+    "eta": [
+     4.696904,
+     5.362514,
+     4.767445,
+     4.882667,
+     5.17546
+    ],
+    "tau2_HH": [
+     13.0752,
+     13.1204,
+     13.0251,
+     12.6131,
+     13.1182
+    ],
+    "tau2_dipole": [
+     9.72,
+     9.8023,
+     9.7839,
+     9.4246,
+     9.7298
+    ],
+    "tau2_OH": [
+     12.0001,
+     12.1109,
+     12.0638,
+     11.6912,
+     12.0421
+    ],
+    "tau1_dipole": [
+     22.1418,
+     21.9185,
+     22.2318,
+     21.2801,
+     22.0178
+    ],
+    "tau1_OH": [
+     23.8989,
+     23.9916,
+     23.9671,
+     23.2394,
+     24.0468
+    ]
+   },
+   "runs_index": {
+    "D": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "eta": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_HH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_dipole": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_OH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau1_dipole": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau1_OH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "param-200": {
+   "display": "step 200",
+   "step": 200,
+   "runs": {
+    "D": [
+     1.445516,
+     1.456056,
+     1.445314,
+     1.4473,
+     1.435395
+    ],
+    "eta": [
+     1.673055,
+     1.502041,
+     1.500333,
+     1.635058,
+     1.614621
+    ],
+    "tau2_HH": [
+     3.7073,
+     3.6942,
+     3.7101,
+     3.7091,
+     3.8201
+    ],
+    "tau2_dipole": [
+     2.91,
+     2.8842,
+     2.9056,
+     2.8951,
+     2.9408
+    ],
+    "tau2_OH": [
+     3.6454,
+     3.5964,
+     3.648,
+     3.6396,
+     3.6983
+    ],
+    "tau1_dipole": [
+     7.0107,
+     6.992,
+     7.0756,
+     7.0114,
+     7.1675
+    ],
+    "tau1_OH": [
+     7.8346,
+     7.7826,
+     7.9028,
+     7.831,
+     7.9812
+    ]
+   },
+   "runs_index": {
+    "D": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "eta": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_HH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_dipole": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_OH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau1_dipole": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau1_OH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "param-400": {
+   "display": "step 400",
+   "step": 400,
+   "runs": {
+    "D": [
+     2.225533,
+     2.185417,
+     2.21935,
+     2.165801,
+     2.206268
+    ],
+    "eta": [
+     0.911711,
+     0.982858,
+     1.12236,
+     1.095419,
+     0.855144
+    ],
+    "tau2_HH": [
+     2.2102,
+     2.255,
+     2.2117,
+     2.2315,
+     2.238
+    ],
+    "tau2_dipole": [
+     1.7458,
+     1.783,
+     1.7784,
+     1.7762,
+     1.7774
+    ],
+    "tau2_OH": [
+     2.1864,
+     2.2599,
+     2.2209,
+     2.2443,
+     2.2391
+    ],
+    "tau1_dipole": [
+     4.3219,
+     4.3969,
+     4.362,
+     4.4008,
+     4.3996
+    ],
+    "tau1_OH": [
+     4.8378,
+     4.9542,
+     4.8917,
+     4.9311,
+     4.9402
+    ]
+   },
+   "runs_index": {
+    "D": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "eta": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_HH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_dipole": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_OH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau1_dipole": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau1_OH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  "param-680": {
+   "display": "Optimized",
+   "step": 680,
+   "runs": {
+    "D": [
+     2.093309,
+     2.112945,
+     2.110959,
+     2.142262,
+     2.112715
+    ],
+    "eta": [
+     1.029984,
+     1.159548,
+     1.086711,
+     1.124543,
+     0.981858
+    ],
+    "tau2_HH": [
+     2.3192,
+     2.3185,
+     2.2985,
+     2.3247,
+     2.3274
+    ],
+    "tau2_dipole": [
+     1.8631,
+     1.8524,
+     1.8405,
+     1.866,
+     1.8694
+    ],
+    "tau2_OH": [
+     2.3179,
+     2.3131,
+     2.3149,
+     2.3216,
+     2.3403
+    ],
+    "tau1_dipole": [
+     4.5412,
+     4.5364,
+     4.5218,
+     4.5575,
+     4.5694
+    ],
+    "tau1_OH": [
+     5.0877,
+     5.0837,
+     5.0757,
+     5.1115,
+     5.1196
+    ]
+   },
+   "runs_index": {
+    "D": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "eta": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_HH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_dipole": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau2_OH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau1_dipole": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tau1_OH": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Code Ocean run file and local launcher: default quick workflow, or `run <task> [options]`.
+exec "${PYTHON:-python}" -u "$(dirname -- "${BASH_SOURCE[0]}")/main.py" "$@"

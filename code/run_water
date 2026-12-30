@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# Run file for a GPU capsule: three water updates with two replicas. Copy its contents into `run` (see README).
+exec "${PYTHON:-python}" -u "$(dirname -- "${BASH_SOURCE[0]}")/main.py" water "$@"

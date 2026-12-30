@@ -1,0 +1,12 @@
+# Local environments and tool caches
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+
+# Generated results
+/results/
