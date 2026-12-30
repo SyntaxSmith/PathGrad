@@ -6,7 +6,7 @@ Zhongyao Wang, Lun Song, Yakun Zeng, Xingao Gong, Rui Shi and Mao Su
 
 PathGrad fits interatomic potentials to dynamical observables using the probability of a Langevin trajectory. This repository includes the Code Ocean examples for a two-dimensional toy model, liquid copper and liquid water, together with the scripts and inputs for all 11 manuscript figures.
 
-[Quick start](#quick-start) · [Recreate the figures](#recreate-the-figures) · [Figshare dataset](https://figshare.com/articles/dataset/_/34981222) · [Download data (ZIP)](https://figshare.com/ndownloader/files/73134409) · [Verification](VERIFICATION.md)
+[Quick start](#quick-start) · [Recreate the figures](#recreate-the-figures) · [Figshare dataset](https://doi.org/10.6084/m9.figshare.34981222) · [Download data (ZIP)](https://ndownloader.figshare.com/files/73134409) · [Verification](VERIFICATION.md)
 
 ## Quick start
 
@@ -83,7 +83,7 @@ bash code/run_water
 
 ## Data and reproduction scope
 
-The [Figshare archive](https://doi.org/10.6084/m9.figshare.34981222) provides the source tables, fitted copper parameters, GPUMD water models at iterations 0, 200, 400 and 680, training logs, transport curves and simulation inputs. The [dataset guide](https://figshare.com/ndownloader/files/73134406) maps the manuscript figures and tables to the files in the [ZIP archive](https://figshare.com/ndownloader/files/73134409). The examples and plotting scripts run without downloading the archive.
+The [Figshare archive](https://doi.org/10.6084/m9.figshare.34981222) provides the source tables, fitted copper parameters, GPUMD water models at iterations 0, 200, 400 and 680, training logs, transport curves and simulation inputs. The [dataset guide](https://ndownloader.figshare.com/files/73134406) maps the manuscript figures and tables to the files in the [ZIP archive](https://ndownloader.figshare.com/files/73134409). The examples and plotting scripts run without downloading the archive.
 
 - [Toy estimators](code/toy_kernel.py) use the same random draws for the three methods. `--paper` runs 2,000 steps for five batch sizes and five batches per size.
 - [Copper training](code/train_copper.py) projects the diffusion update onto the tangent plane of the structural constraint.

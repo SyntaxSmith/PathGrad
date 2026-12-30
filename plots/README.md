@@ -1,6 +1,6 @@
 # Manuscript figure guide
 
-Run `MPLBACKEND=Agg python plots/render.py` from the repository root after [installing the dependencies](../README.md#quick-start). Each row below gives the output stem under `results/figures/`. The PDF and SVG files share the same stem. The [Figshare guide](https://figshare.com/ndownloader/files/73134406) maps the data archive to the same figures and tables.
+Run `MPLBACKEND=Agg python plots/render.py` from the repository root after [installing the dependencies](../README.md#quick-start). Each row below gives the output stem under `results/figures/`. The PDF and SVG files share the same stem. The [Figshare guide](https://ndownloader.figshare.com/files/73134406) maps the data archive to the same figures and tables.
 
 | Figure | Output stem | Function | Input under `data/` |
 | --- | --- | --- | --- |
